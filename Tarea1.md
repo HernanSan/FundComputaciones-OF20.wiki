@@ -34,11 +34,13 @@ Algoritmo para resolver una ecuación de primer grado
 2.	Resuelve cada operación del lado de la ecuación de forma separada.
 3.	El último paso para resolver ecuaciones de primer grado es dividir la unidad por el número que tiene la incógnita.
 Fin
+
 Algoritmo para resolver una multiplicación 
 1.	Se multiplica el multiplicador por cada una de las cifras del multiplicando, de derecha a izquierda.
 2.	Las unidades del producto se escriben debajo de la raya.
 3.	Las decenas de cada producto se suman al producto siguiente.
 Fin
+
 Algoritmo para resolver  una suma 
 1.	Colocar los sumandos uno debajo del otro, de manera que coincidan las unidades en la misma columna.
 2.	Sumar cada columna por separado empezando por las unidades.
