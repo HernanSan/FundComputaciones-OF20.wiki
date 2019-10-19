@@ -1,26 +1,56 @@
                  
 **2)Algoritmos orientados a datos**
+<html>
+<head><title>Ejemplo de tabla sencilla</title></head>
+<body>
 
-Calcular las notas de estudiantes de Fundamentos Computacionales del transcurso de los dos bimestres.
+<h1>Calcular el total de una compra</h1>
 
-Algoritmo de análisis:
-1. Inicio.
-2. Se pide Cuantos estudiantes son.
-3. Se pide las notas del primer Bimestre de cada estudiante.
-4. Se pide las notas del segundo Bimestre de cada estudiante. 
-5. Se calcula la suma de los dos Bimestres.
-6. Nota final.
-6. Fin.
+<table>
+<tr>
+  <td><strong>Nro. Pasos</strong></td>
+  <td><strong>Algoritmo de Análisis</strong></td>
+  <td><strong>Algoritmo orientado a datos</strong></td>
+</tr>
 
-Algoritmo orientado a datos:
+<tr>
+  <td>1</td>
+  <td>Inicio</td>
+  <td>Inicio</td>
+</tr>
 
-1. Inicio
-2. Se pide Cuantos estudiantes son(numero_estudiantes,i(50)[1-n])
-3. Se pide las notas del primer Bimestre de los estudiantes(not_primer_bim,d(5)[0-9])
-4. Se pide las notas del segundo Bimestre de los estudiantes(not_segundo_bim,d(5)[0-9])
-5. Se suma el resultado de las notas del final de los bimestres para tener la nota final(not_primer_bim,d(5)[0-9] más (not_segundo_bim,d(5)[0-9]
-6. Nota final (not_final,d(5)[(0-9)])
-7. Fin.
+<tr>
+  <td>2</td>
+  <td>Se pide el costo de todos los productos</td>
+  <td> productos,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>3</td>
+  <td>Se Suman todos los productos</td>
+  <td>Suma,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>4</td>
+  <td>Suma total de productos</td>
+  <td>Suma_total,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>5</td>
+  <td>Total</td>
+  <td>Total,d(5)[(0-9)]</td>
+</tr>
+
+</table>
+</body>
+</html>
+
+
+
+
+
 
 **1) Identificación de variable**
 
@@ -57,11 +87,15 @@ Algoritmo orientado a datos:
  <td>Perimetro,(5)[(0-9)]</td>
 </tr>
 
+<tr>
+  <td>Calcular el radio de una circunferencia</td>
+  <td></td>
+  <td>Decimal</td>
+ <td>Perimetro,(5)[(0-9)]</td>
+</tr>
+
 </tr>
 </table>
 </body>
 </html>
-
-
-
 
