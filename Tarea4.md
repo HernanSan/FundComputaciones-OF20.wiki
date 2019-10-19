@@ -1,7 +1,10 @@
-                 
-**2)Algoritmos orientados a datos**
+# Tarea#4
+
+### Por: Hernan Alejandro Sanchez Matamoros 
+                
+###  **2)Algoritmos orientados a datos**
 <html>
-<head><title>Ejemplo de tabla sencilla</title></head>
+
 <body>
 
 <h1>Calcular el total de una compra</h1>
@@ -42,6 +45,65 @@
   <td>Total</td>
   <td>Total,d(5)[(0-9)]</td>
 </tr>
+<tr>
+  <td>6</td>
+  <td>Fin</td>
+  <td>Fin</td>
+</tr>
+
+
+</table>
+</body>
+</html>
+
+<html>
+
+<body>
+
+<h1>Calcular el perímetro de un rectángulo</h1>
+
+<table>
+<tr>
+  <td><strong>Nro. Pasos</strong></td>
+  <td><strong>Algoritmo de Análisis</strong></td>
+  <td><strong>Algoritmo orientado a datos</strong></td>
+</tr>
+
+<tr>
+  <td>1</td>
+  <td>Inicio</td>
+  <td>Inicio</td>
+</tr>
+
+<tr>
+  <td>2</td>
+  <td>Se pide la medida de los lados</td>
+  <td>lados,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>3</td>
+  <td>Se Suman todos los lados</td>
+  <td>Suma_de_lados,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>4</td>
+  <td>Resultado del perimetro</td>
+  <td>Perimetro,d(5)[(0-9)]</td>
+</tr>
+
+<tr>
+  <td>5</td>
+  <td>Total</td>
+  <td>Total,d(5)[(0-9)]</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Fin</td>
+  <td>Fin</td>
+</tr>
+
 
 </table>
 </body>
@@ -49,7 +111,12 @@
 
 
 
-
+<table>
+<tr>
+  <td><strong>Nro. Pasos</strong></td>
+  <td><strong>Algoritmo de Análisis</strong></td>
+  <td><strong>Algoritmo orientado a datos</strong></td>
+</tr>
 
 
 **1) Identificación de variable**
@@ -89,7 +156,7 @@
 
 <tr>
   <td>Calcular el radio de una circunferencia</td>
-  <td></td>
+  <td>Se realiza C = 2 π </td>
   <td>Decimal</td>
  <td>Perimetro,(5)[(0-9)]</td>
 </tr>
