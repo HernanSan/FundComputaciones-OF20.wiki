@@ -1,10 +1,26 @@
 **1) Identificación de variable**
 
-Nombre Variable: Bus de la UTPL         
-Descripción :Numero de bus que   debo coger para ir a la Universidad.          
-Tipo de dato:  Entero                 
-Dominio: i[1-n]
-                        
+<h1>Algoritmo matemático</h1>
+
+<table>
+<tr>
+  <td><strong>Nombre Variable</strong></td>
+  <td><strong>Descripción</strong></td>
+  <td><strong>Tipo de dato</strong></td>
+ <td><strong>Dominio</strong></td>
+</tr>
+
+<tr>
+  <td>Calculo del área de un cuadrado</td>
+  <td>Sumar todos sus lados </td>
+  <td>Decimal</td>
+ <td>area_de_cuadrado,d(4)[(1-n)]</td>
+</tr>
+</table>
+
+</body>
+</html>
+                     
 **2)Algoritmos orientados a datos**
 
 Calcular las notas de estudiantes de Fundamentos Computacionales del transcurso de los dos bimestres.
@@ -19,12 +35,11 @@ Algoritmo de análisis:
 6. Fin.
 
 Algoritmo orientado a datos:
+
 1. Inicio
 2. Se pide Cuantos estudiantes son(numero_estudiantes,i[1-n]
 3. Se pide las notas del primer Bimestre de cada estudiante(not_primer_bim,d[1-n]
 4. Se pide las notas del segundo Bimestre de cada estudiante(not_segundo_bim,d[1-n]
-5. Se suma el resultado de los bimestres para tener la nota final (not_primer_bim,d[1-n] mas (not_segundo_bim,d[1-n]
+5. Se suma el resultado de los bimestres para tener la nota final (not_primer_bim,d[1-n] más (not_segundo_bim,d[1-n]
 6. Nota final
 7. Fin.
-
-
