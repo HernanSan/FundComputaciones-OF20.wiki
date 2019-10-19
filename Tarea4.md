@@ -44,17 +44,17 @@ Algoritmo orientado a datos:
 
 
 <tr>
-  <td>HTML</td>
-  <td>20</td>
-  <td>16:00 - 20:00</td>
- <td>16:00 - 20:00</td>
+  <td>Calcular el total de una compra</td>
+  <td>Se suma todos sus datos</td>
+  <td>Decimal</td>
+ <td>Total_pagar,d(5)[(0-9)]</td>
 </tr>
 
 <tr>
-  <td>HTML</td>
-  <td>20</td>
-  <td>16:00 - 20:00</td>
- <td>16:00 - 20:00</td>
+  <td>Calcular el perimetro de un rectangulo</td>
+  <td>Se suman todos sus lados</td>
+  <td>Decimal</td>
+ <td>Perimetro,(5)[(0-9)]</td>
 </tr>
 
 </tr>
