@@ -24,6 +24,8 @@ Algoritmo orientado a datos:
 
 **1) Identificación de variable**
 
+<body>
+
 <h1>Algoritmo matemático</h1>
 
 <table>
@@ -36,11 +38,30 @@ Algoritmo orientado a datos:
 
 <tr>
   <td>Calculo del área de un cuadrado</td>
-  <td>Sumar todos sus lados </td>
+  <td>Sumar todos sus lados</td>
   <td>Decimal</td>
  <td>area_de_cuadrado,d(4)[(0-9)]</td>
+
+
+<tr>
+  <td>HTML</td>
+  <td>20</td>
+  <td>16:00 - 20:00</td>
+ <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>HTML</td>
+  <td>20</td>
+  <td>16:00 - 20:00</td>
+ <td>16:00 - 20:00</td>
+</tr>
+
 </tr>
 </table>
-
 </body>
 </html>
+
+
+
+
