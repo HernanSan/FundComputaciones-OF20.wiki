@@ -83,13 +83,6 @@
 
 <h1></h1>
 
-
-
-
-
-
-
-
 <table>
 <tr>
   <td><strong>Nombre Variable</strong></td>
@@ -100,10 +93,10 @@
 
 
 <tr>
-  <td></td>
-  <td></td>
-  <td></td>
- <td>x(15)[(A-Z),(a-z),(BS)]</td>
+  <td>valPrimElem</td>
+  <td>Valor del Primer Elemento(a)</td>
+  <td>Decimal</td>
+ <td>d[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
