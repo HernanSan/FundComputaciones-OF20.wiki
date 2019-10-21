@@ -2,75 +2,62 @@
 
 <table>
 <tr>
+ <td><strong>Nro. Variable</strong></td>
   <td><strong>Nombre Variable</strong></td>
   <td><strong>Descripción</strong></td>
   <td><strong>Tipo de Dato</strong></td>
  <td><strong>Dominio</strong></td>
 </tr>
 
+<tr>
+ <td>1</td>
+  <td>Inicio</td>
+  <td></td>
+  <td></td>
+ <td></td>
+</tr>
 
 <tr>
+ <td>2</td>
   <td>valPrimElem</td>
   <td>Valor del Primer Elemento(a)</td>
   <td>Decimal</td>
- <td>d[(A-Z),(a-z),(BS)]</td>
+ <td>d[(0-9)]</td>
 </tr>
 
 <tr>
+<td>3</td>
+  <td>valSegElem</td>
+  <td>Valor Segundo elemento(b)</td>
+  <td>Decimal</td>
+ <td>d[(0-9)]</td>
+</tr>
+
+<tr>
+ <td>4</td>
+  <td>ValTerElem</td>
+  <td>Valor Tercer elemento(c)</td>
+  <td>Decimal</td>
+  <td>d[(0-9)]</td>
+</tr>
+
+<tr>
+ <td>5</td>
+  <td>result_icng</td>
+  <td>Se muestra el resultado de la incógnita: Se multiplica el segundo elemento(b) por el tercero(c) y se divide por el preimero(a)</td>
+  <td>Decimal y Cadena</td>
+ <td>X,d[(0-9)]</td>
+</tr>
+
+
+<tr>
+<td>6</td>
+  <td>Fin</td>
   <td></td>
   <td></td>
-  <td></td>
- <td>x(15)[(A-Z),(a-z),(BS)]</td>
+ <td></td>
 </tr>
 
-<tr>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td>x(20)[(A-Z),(a-z),(1-n),(BS)]</td>
-</tr>
-
-<tr>
-  <td>correo</td>
-  <td>Correo a crear</td>
-  <td>Cadena</td>
- <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
-</tr>
-
-<tr>
-  <td>cont</td>
-  <td>Contraseña</td>
-  <td>Cadena</td>
- <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
-</tr>
-
-<tr>
-  <td>nCont</td>
-  <td>Nuevamente la contraseña</td>
-  <td>Cadena</td>
- <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
-</tr>
-
-<tr>
-  <td>pais</td>
-  <td>País del Usuario </td>
-  <td>Cadena</td>
- <td>x(20)[(A-Z),(a-z),(BS)]</td>
-</tr>
-
-<tr>
-  <td>cell</td>
-  <td>numero de celular</td>
-  <td>Cadena</td>
- <td>x(12)[3(0-9),9(0-9)]</td>
-</tr>
-
-<tr>
-  <td>sexo</td>
-  <td>Sexo del Usuario</td>
-  <td>Cadena</td>
- <td>x(10)[(A-Z),(a-z)]</td>
-</tr>
 
 </table>
 
