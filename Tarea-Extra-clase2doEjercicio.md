@@ -49,9 +49,16 @@
  <td>X,d[(0-9)]</td>
 </tr>
 
-
 <tr>
 <td>6</td>
+  <td>resultado</td>
+  <td>Resultado de la incognita(x)</td>
+  <td>Decimal</td>
+ <td>X,d[(0-9)]</td>
+</tr>
+
+<tr>
+<td>7</td>
   <td>Fin</td>
   <td></td>
   <td></td>
