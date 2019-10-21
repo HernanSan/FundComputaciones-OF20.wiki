@@ -10,6 +10,12 @@
   <td><strong>Tipo de Dato</strong></td>
  <td><strong>Dominio</strong></td>
 </tr>
+<tr>
+  <td><strong>Inicio</td>
+  <td><strong></td>
+  <td><strong></td>
+ <td><strong></td>
+</tr>
 
 
 <tr>
@@ -73,6 +79,13 @@
   <td>Sexo del Usuario</td>
   <td>Cadena</td>
  <td>x(10)[(A-Z),(a-z)]</td>
+</tr>
+
+<tr>
+  <td>Fin</td>
+  <td></td>
+  <td></td>
+ <td></td>
 </tr>
 
 </table>
