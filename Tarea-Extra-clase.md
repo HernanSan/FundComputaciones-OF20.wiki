@@ -1,5 +1,6 @@
 ## Identificador de variable
 **Ejercicio 1:** Se requiere crear una cuenta de correo electrónico. 
+
 <h1></h1>
 
 <table>
@@ -77,11 +78,17 @@
 </table>
 
 </body>
-</html>
-
+</html> 
 **Ejercicio 2:** Se requiere resolver una regla de tres
 
 <h1></h1>
+
+
+
+
+
+
+
 
 <table>
 <tr>
@@ -93,23 +100,23 @@
 
 
 <tr>
-  <td>nombres</td>
-  <td>Nombres del Usuario</td>
-  <td>Cadena</td>
+  <td></td>
+  <td></td>
+  <td></td>
  <td>x(15)[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
-  <td>apellidos</td>
-  <td>Apellidos del Usuario</td>
-  <td>Cadena</td>
+  <td></td>
+  <td></td>
+  <td></td>
  <td>x(15)[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
-  <td>nombUsuario</td>
-  <td>Nombre en el correo</td>
-  <td>Cadena</td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>x(20)[(A-Z),(a-z),(1-n),(BS)]</td>
 </tr>
 
