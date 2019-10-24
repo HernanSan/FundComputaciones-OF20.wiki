@@ -73,7 +73,7 @@ promedios<-0
 
 sumaDeNotas<-not1+not2+not3+not4+not5
 
-Promedio<-suma de notas*cantidad de notas(5) 
+Promedio<-suma de notas/cantidad de notas(5) 
 
 Salida
 
