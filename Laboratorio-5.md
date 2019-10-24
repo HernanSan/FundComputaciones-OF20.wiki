@@ -22,5 +22,59 @@ Algoritmo Orientado a Datos.
 4. not4,d[(0-9)]
 5. not5,d[(0-9)]
 6. sumaNotTotal,d[(0-9)]
-7. resultado
-8. promedios
+7. resultado,d[(0-9)]
+8. promedios,d[(0-9)]
+
+Miniespecificación
+
+Inicio
+
+//Declaración de Variables
+
+not1,d[(0-9)]
+
+not2,d[(0-9)]
+
+not3,d[(0-9)]
+
+not4,d[(0-9)]
+
+not5,d[(0-9)]
+
+sumaNotTotal,d[(0-9)]
+
+promedios,d[(0-9)
+
+//Nacionalización de variables
+
+not1<-0, not2<-0, not3<-0, not4<-0, not5<-0, sumaNotTotal<-0
+
+promedios<-0
+
+<<"Ingrese la nota1"
+
+>>nota 1
+
+<<"Ingrese la nota2"
+
+>>nota 2
+
+<<"Ingrese la nota3"
+
+>>nota 3
+
+<<"Ingrese la nota4"
+
+>>nota 4
+
+<<"Ingrese la nota5"
+
+ >>nota 5
+
+sumaDeNotas<-not1+not2+not3+not4+not5
+
+Promedio<-suma de notas*cantidad de notas(5) 
+
+Salida
+
+<<"Promedio:" 
