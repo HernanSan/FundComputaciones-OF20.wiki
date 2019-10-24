@@ -1,5 +1,7 @@
 ## Identificador de variable
 **Ejercicio 1:** Se requiere crear una cuenta de correo electrónico. 
+Algoritmo Orientado a Datos:
+
 
 <h1></h1>
 
@@ -91,15 +93,7 @@
 </table>
 
 </body>
-</html> 
+</html>
 
 
-
-
-**Ejercicio 2:** Se requiere resolver una regla de tres
-nydfwqgbfiuqbwfownfo
-diuqbduiqbdunqd
-duqbd9uqbd9uqbdu9pqd
-doíwndúbqn
-qd9uqdhgu9qd
 
