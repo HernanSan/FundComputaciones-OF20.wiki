@@ -12,6 +12,7 @@
 <td><strong>Algoritmo Orientado a Datos</strong></td>
 </tr>
 <tr>
+
   <td><strong>Inicio</td>
   <td><strong></td>
   <td><strong></td>
