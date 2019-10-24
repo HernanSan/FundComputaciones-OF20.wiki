@@ -97,10 +97,34 @@ Algoritmo Orientado a Datos
 
 1.primerV,d[(0-9)]
 
-2.primerV,d[(0-9)]*galon,d[(0.64)]
+2.primerV,d[(0-9)]*galon,d[(0.264)]
 
 3.resultado,d[(0-9)]
 
 Miniespecificaciones 
+//Declaración de variables
+primerV,d[(0-9)]
+
+galon,d[(0.264)]
+
+resultado,d[(0-9)]
+
+//Inicializacion de variables
+
+primerV <--0
+
+galon <--0
+
+resultado <--0
+
+<<"Ingrese el primer valor"
+
+>>primerV
+
+primerV*galon
+
+<<"Resultado de la conversion:"
+
+
 
 
