@@ -78,3 +78,29 @@ Promedio<-suma de notas/cantidad de notas(5)
 Salida
 
 <<"Promedio:" 
+
+# Conversión de litros a galones
+
+Lenguaje natural
+
+Inicio
+
+1.Ingresar valor del primer elemento(Lt)
+
+2.Multiplicar primer elemento por 0.264 que es la equivalencia de 1lt a galones 
+
+3. Resultado de galones 
+
+Fin
+
+Algoritmo Orientado a Datos
+
+1.primerV,d[(0-9)]
+
+2.primerV,d[(0-9)]*galon,d[(0.64)]
+
+3.resultado,d[(0-9)]
+
+Miniespecificaciones 
+
+
