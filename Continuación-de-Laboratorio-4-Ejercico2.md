@@ -7,7 +7,7 @@
   <td><strong>Descripción</strong></td>
   <td><strong>Tipo de Dato</strong></td>
  <td><strong>Dominio</strong></td>
- <td><strong>Dominio</strong></td>
+ <td><strong>Algoritmo Orientado a Datos</strong></td>
 </tr>
 
 <tr>
