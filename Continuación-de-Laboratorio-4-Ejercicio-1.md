@@ -1,7 +1,5 @@
 ## Identificador de variable
 **Ejercicio 1:** Se requiere crear una cuenta de correo electrónico. 
-Algoritmo Orientado a Datos:
-
 
 <h1></h1>
 
@@ -11,12 +9,14 @@ Algoritmo Orientado a Datos:
   <td><strong>Descripción</strong></td>
   <td><strong>Tipo de Dato</strong></td>
  <td><strong>Dominio</strong></td>
+<td><strong>Algoritmo Orientado a Datos</strong></td>
 </tr>
 <tr>
   <td><strong>Inicio</td>
   <td><strong></td>
   <td><strong></td>
  <td><strong></td>
+<td><strong></td>
 </tr>
 
 
@@ -25,6 +25,7 @@ Algoritmo Orientado a Datos:
   <td>Nombres del Usuario</td>
   <td>Cadena</td>
  <td>x(15)[(A-Z),(a-z),(BS)]</td>
+<td>nombres,x(15)[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
@@ -32,6 +33,7 @@ Algoritmo Orientado a Datos:
   <td>Apellidos del Usuario</td>
   <td>Cadena</td>
  <td>x(15)[(A-Z),(a-z),(BS)]</td>
+<td>apellidos,x(15)[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
@@ -39,6 +41,7 @@ Algoritmo Orientado a Datos:
   <td>Nombre en el correo</td>
   <td>Cadena</td>
   <td>x(20)[(A-Z),(a-z),(1-n),(BS)]</td>
+ <td>nombCorreo,x(20)[(A-Z),(a-z),(1-n),(BS)]</td>
 </tr>
 
 <tr>
@@ -46,6 +49,7 @@ Algoritmo Orientado a Datos:
   <td>Correo a crear</td>
   <td>Cadena</td>
  <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
+<td>correo,x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
 </tr>
 
 <tr>
@@ -53,6 +57,7 @@ Algoritmo Orientado a Datos:
   <td>Contraseña</td>
   <td>Cadena</td>
  <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
+<td>cont,x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
 </tr>
 
 <tr>
@@ -60,6 +65,7 @@ Algoritmo Orientado a Datos:
   <td>Nuevamente la contraseña</td>
   <td>Cadena</td>
  <td>x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
+<td>nCont,x(15)[(A-Z),(a-z),(1-n),(BS)]</td>
 </tr>
 
 <tr>
@@ -67,6 +73,7 @@ Algoritmo Orientado a Datos:
   <td>País del Usuario </td>
   <td>Cadena</td>
  <td>x(20)[(A-Z),(a-z),(BS)]</td>
+ <td>pais,x(20)[(A-Z),(a-z),(BS)]</td>
 </tr>
 
 <tr>
@@ -74,6 +81,7 @@ Algoritmo Orientado a Datos:
   <td>numero de celular</td>
   <td>Cadena</td>
  <td>x(12)[3(0-9),9(0-9)]</td>
+<td>cell,x(12)[3(0-9),9(0-9)]</td>
 </tr>
 
 <tr>
@@ -81,6 +89,7 @@ Algoritmo Orientado a Datos:
   <td>Sexo del Usuario</td>
   <td>Cadena</td>
  <td>x(10)[(A-Z),(a-z)]</td>
+<td>sexo,x(10)[(A-Z),(a-z)]</td>
 </tr>
 
 <tr>
@@ -88,12 +97,11 @@ Algoritmo Orientado a Datos:
   <td></td>
   <td></td>
  <td></td>
+ <td></td>
 </tr>
 
 </table>
 
 </body>
 </html>
-
-
 
