@@ -1,7 +1,5 @@
 <html>
-
 <body>
-
 <table>
 <tr>
   <td><strong>ángulo</strong></td>
@@ -21,11 +19,40 @@
   <td>El angulo no es un angulo recto</td>
 </tr>
 
-
 </table>
-
 </body>
 </html>
+
+
+</table>
+</body>
+</html>
+
+<html>
+<body>
+<table>
+<tr>
+  <td><strong></strong></td>
+  <td><strong>Proceso</strong></td>
+  <td><strong>Salida</strong></td>
+</tr>
+
+<tr>
+  <td>temp</td>
+  <td></td>
+  <td>Salida</td>
+</tr>
+
+<tr>
+  <td>115</td>
+  <td></td>
+  <td>Arriba del punto de wbullicion</td>
+</tr>
+
+</table>
+</body>
+</html>
+
 
 
 
@@ -79,9 +106,7 @@
   <td></td>
 </tr>
 
-
 </table>
-
 </body>
 </html>
 
