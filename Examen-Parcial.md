@@ -1,0 +1,6 @@
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202027.jpg)
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202117.jpg)
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202137.jpg)
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202156.jpg)
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202214.jpg)
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Examen%20Parcial/IMG_20191110_202246.jpg)
