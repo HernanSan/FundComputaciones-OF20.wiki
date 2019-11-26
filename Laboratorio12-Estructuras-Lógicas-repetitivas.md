@@ -408,4 +408,10 @@ alumnos	nota	aprobado	reprobado	salida
 
 Reprobados: 3
 
+### 3.125
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Laboratorio12/Sin%20t%C3%ADtulo.png)
+### 3.126
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Laboratorio12/Sintitulo%202.png)
+### 3.127
+![](https://github.com/HernanSan/FundComputaciones-OF20/blob/master/Laboratorio12/Sin%20t%C3%ADtulo3.png)
 
