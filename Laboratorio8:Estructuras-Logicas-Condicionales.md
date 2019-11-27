@@ -96,13 +96,13 @@ n<-0
 
 Si n>0 entonces 
 
-<<"A+n"
+     <<"A+n"
 
-Sino
+    Sino
 
-<<"B+n"
+       <<"B+n"
 
- Fin_Si
+Fin_Si
 
 Fin
 
@@ -129,11 +129,11 @@ pen<-0
 
 Si pen<0.5 entonces
 
-flag<-0
+     flag<-0
 
 Sino 
 
-flag<-1
+     flag<-1
 
 Fin_Si
 
@@ -161,11 +161,11 @@ edad<-0
 
 Si edad>=18 entonces 
 
-<<"La persona es mayor de edad"
+       <<"La persona es mayor de edad"
 
 Sino
 
-<<"La persona es menor de eda"
+        <<"La persona es menor de edad"
 
 ### f ) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario,
 ### “Es un hombre”.
@@ -188,11 +188,11 @@ ing<-0
 
 Si ing==F entonces
 
-<<"Esuna mujer"
+     <<"Es una mujer"
 
 Sino
  
->>"Es un hombre"
+     <<"Es un hombre"
 
 Fin_Si
 
@@ -229,11 +229,11 @@ aprox<-0
 
 Si (volt1-volt2)>0.001 entonces
 
-aprox<-0
+       aprox<-0
 
 Sino
 
-(voltios1-voltios2)/2.0
+       (voltios1-voltios2)/2.0
 
 Fin_Si
 
@@ -260,17 +260,17 @@ fre<-0
 
 Si fre>60 entonces 
 
-<<"La frecuencia es demaciada altas"
+        <<"La frecuencia es demaciada altas"
 
 Sino
 
-<<"La frecuencia es baja"
+         <<"La frecuencia es baja"
 
 Fin_Si
 
 Fin
 
-### i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como
+### i) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como
 ### (temp1 - temp2)*0.01.
 
 Inicio
@@ -330,7 +330,7 @@ experimental<-0
 
 Si (teorico-experomental)>5 entonces
 
-error<- (teorico-experimental)*100/teorico
+        error<- (teorico-experimental)*100/teorico
 
 Fin_Si
 
@@ -372,9 +372,9 @@ p<-0
 
 Si (x>y)&z<20 entonces
 
-<<"Ingrese un valor para P"
+       <<"Ingrese un valor para P"
 
->>P
+         >>P
 
 ### l ) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
 
@@ -400,9 +400,9 @@ tiempo<-0
 
 Si 20<distancia<35 entonces
 
->>Ingrese el valor de tiempo: "
+        >>Ingrese el valor de tiempo: "
 
-<<tiempo
+        <<tiempo
 
 Fin_Si
 
@@ -446,29 +446,29 @@ año<-0
 
 Si mes==1 o mes=3 o mes=5 o mes=7 o mes= 9 o mes=11 entonces
 
-dia<-[1-31]
+       dia<-[1-31]
 
 Sino
 
-si mes=4 o mes=6 o mes=8 o mes= 10 o mes=12 entonces
+        si mes=4 o mes=6 o mes=8 o mes= 10 o mes=12 entonces
 
-dia<-[1-30]
+               dia<-[1-30]
 
 Sino
 
-Si mes=12 entonces 
+        Si mes=12 entonces 
 
-dia<-[1-28]
+               dia<-[1-28]
 
 Fin_Si 
 
 Si año<1990&año>2010 entonces
 
-<<"Ingrese un año dentro del rango"
+        <<"Ingrese un año dentro del rango"
 
-Si ((año=1992 o año=1994 o año=1996 o año=2000 o año=2004 o año=2008)&mes2) entonces
+                  Si ((año=1992 o año=1994 o año=1996 o año=2000 o año=2004 o año=2008)&mes2) entonces
 
-mes<-[1-12]
+                               mes<-[1-12]
 
 fin_Si
 
@@ -517,15 +517,15 @@ n3<-0
 
 Si(n1<n2) entonces
 
-n3<-n2modn1
+      n3<-n2modn1
 
 "El numero" +n1+ "es menor que +n2+"
 
 Sino
 
-Sin1>n2 entonces
+      Sin1>n2 entonces
 
-n3<-nimodn2
+       n3<-nimodn2
 
 <<"El numero" +n2+ "es menor que" +n1+
 
@@ -577,13 +577,13 @@ psi<-0
 
 Si t<=35 entonces
 
-psi<-0.46t
+      psi<-0.46t
 
 Sino
 
-Si t>35 entonces
+         Si t>35 entonces
 
-psi<- 0.19*t+9.45
+         psi<- 0.19*t+9.45
 
 Fin_Si
 
@@ -635,40 +635,40 @@ n4-0
 
 Si(((n3>n1&n3>n2)&(n3=n4)) o ((n2>n1&n2>n3)&(n2=n4)) o ((n1>n2&n1>n3)&(n1=n4))) entonces
 
-Si (n3>n1&n3>n2) entonces 
+        Si (n3>n1&n3>n2) entonces 
 
-n4<-((n1*n1)+(n2*n2)^(1/2)
+               n4<-((n1*n1)+(n2*n2)^(1/2)
 
-Fin_Si
+         Fin_Si
 
-Si(n3==n4) entonces
+                     Si(n3==n4) entonces
 
-<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+                          <<"Todos los numeros pueden ser lados de un triangulo rectangulo"
 
-Fin-Si
+                    Fin-Si
 
 Fin_Si
 
 Si (n2>n1&>n3) entonces 
 
-n4<-((n1*n1)+(n3*n3)^(1/2)
+       n4<-((n1*n1)+(n3*n3)^(1/2)
 
 Fin_Si
 
 Si(n2==n4) entonces
 
-<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+        <<"Todos los numeros pueden ser lados de un triangulo rectangulo"
 
 
-Si (n1>n2&>n3) entonces 
+               Si (n1>n2&>n3) entonces 
 
-n4<-((n2*n2)+(n3*n3)^(1/2)
+                    n4<-((n2*n2)+(n3*n3)^(1/2)
 
 Fin_Si
 
 Si(n1==n4) entonces
 
-<<"Todos los numeros pueden ser lados de un triangulo rectangulo"
+         <<"Todos los numeros pueden ser lados de un triangulo rectangulo"
 
 Fin_Si
 
@@ -716,11 +716,11 @@ n2<-0
 
 Si n1>n2 entonces 
 
-<<"El primer numero es mayor"
+      <<"El primer numero es mayor"
 
 Sino
 
-<<"El primer numero es menor"
+      <<"El primer numero es menor"
 
 Fin_Si
 
@@ -767,16 +767,17 @@ Si tolerancia <0.1 entonces
 
 Si tolerancia =>0.1 & <1 entonces
 
->>Grado militar
+     >>Grado militar
 
-Si tolerancia =>1 & <10 entonces 
+            Si tolerancia =>1 & <10 entonces 
 
-<<"Grado comercial"
+                  <<"Grado comercial"
 
-Sino
+             Sino
 
-<<"Grado de juguete"
+                  <<"Grado de juguete"
 
+            Fin_Si
 Fin_Si
 
 Fin
@@ -832,11 +833,11 @@ n3<-0
 
 Si n1<n2<n3 entonces
 
-<<"Los numeros siestan en orden"
-
+      <<"Los numeros siestan en orden"
+ 
 Sino 
 
-<<" los numeros no estan en orden"
+      <<" los numeros no estan en orden"
 
 Fin_Si
 
@@ -866,17 +867,17 @@ num1 <- 0
 Si (num1<0) entonces
 
 
-<<"El número es menor que cero"
+      <<"El número es menor que cero"
 
 Sino
 
-SI (num1>=0 && num1<=100)
+      SI (num1>=0 && num1<=100)
 
-<<“El número es menor o igual que 100 y mayor o igual que 0”
+             <<“El número es menor o igual que 100 y mayor o igual que 0”
 
-Sino
+      Sino
 
-Si (num1>100)
+              Si (num1>100)
 
 <<“El número es mayor que 100”
 
@@ -933,7 +934,7 @@ n<-0
 
 Si n==1 entonces
 
-n<-1
+    n<-1
 
 <<n
 
@@ -980,14 +981,14 @@ monto<-0
 
 si n>=250 entonces
 
-monto<-n*5000
+      monto<-n*5000
 
 <<"El monto a pagara va ser: " +monto+
 
 
-Si (n*5000)+100000 entonces
+        Si (n*5000)+100000 entonces
 
-monto<-(n*5000)+100000
+               monto<-(n*5000)+100000
 
 <<"El monto a pagar va ser: "+monto+
 
@@ -1035,16 +1036,16 @@ num5 <- 0
 
 Si ((num1>num2 && num1>num3) o (num2>num1 && num2>num3) o (num3>num1 && num3>num2)) entonces
 
-Si (num1>num2 && num1>num3) entonces
+       Si (num1>num2 && num1>num3) entonces
 
 
-num4 <- num1 mod num2
+            num4 <- num1 mod num2
 
-num5 <- num1 mod num3
+            num5 <- num1 mod num3
 
 Si (num4==0 && num5==0) entonces
 
-<< “Si,”, +num1
+        << “Si,”, +num1
 
 Fin_si
 
@@ -1053,13 +1054,13 @@ Fin_si
 Si (num2>num1 && num2>num3) entonces
 
 
-num4 <- num2 mod num1
+         num4 <- num2 mod num1
 
-num5 <- num2 mod num3
+         num5 <- num2 mod num3
 
 Si (num4==0 && num5==0) entonces
 
-<< “Si,”, +num2
+         << “Si,”, +num2
 
 Fin_si
 
@@ -1074,7 +1075,7 @@ num5 <- num3 mod num2
 
 Si (num4==0 && num5==0) entonces
 
-<< “Si,”, +num3
+     << “Si,”, +num3
 
 Fin_si
 
