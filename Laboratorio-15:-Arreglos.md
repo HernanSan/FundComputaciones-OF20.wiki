@@ -4,11 +4,12 @@
 
 ### Salida: El vector invertido es [2, 7, 3, 6, 2, 4].
 
-n,i,i[0-n]
+Inicio
 
 
 
-### 2. Dado una serie de notas de alumnos, almacenelas en un vector, calcule la media y determine cuantos alumnos superan la media y cuantos están por debajo de esta.
+
+### 2. Dado una serie de notas de alumnos, almacenelas en un vector, calcule la media y determine cuantos alumnos superan la media y cuantos están por debajo de esta
 
 ### Entrada: A =[4.4, 2.2, 4.6, 3.1, 5.0, 2.1]. Salida: 3 notas que superan la media; 3 notas están por debajo de esta.
 
@@ -62,29 +63,34 @@ Fin
 
 Inicio
 
-	n, i, num,i[0-n]
+  i,n,num,i[0-n]
 
-	
-	vector[n],i[0-n]
-		
-<<”¿Cuántos números quiere ingresar?”
+   i<-0, num<-0
 
-	>>n
+        <<”Ingrese el límite del arreglo”
 
-	Para(i<-0 ; i<n ; i++) hacer
+        >>n
 
-		<<”Ingrese el numero:  ”,  +i
+         A[n],i[0-n]
 
-		>>num
+          <<”Ingrese el numero a verificar”
 
-	Fin_Para
-	
-	<<”Ingrese el numero a comprobar:  ”
+         >>num
 
-	>>numero
+            Para(i<-0;i<n;i++)hacer
 
-	Para(i<-0 ; i<n ; i++) hacer
+	           Si (A[i]>num) entonces
 
+		       <<”El nemero mayor es: “.+A[i]
+
+		        <<”Y esta en la posición “, i, “ posicion”
+
+	            Fin_Si
+
+             Fin_Para
+
+Fin
+         
 
 ### 7. Muestre el mínimo elemento de un array dado.
 
@@ -100,7 +106,7 @@ Inicio
 
 	vector[n],i[0-n]
 
-<<”¿Cuántos números quiere ingresar?”
+       <<”¿Cuántos números quiere ingresar?”
 
 	>>n
 
@@ -114,10 +120,11 @@ Inicio
  
 	Para(i<-0 ; i<n ; i++) hacer
 
-		Si(vector[i]< minimo) entonces
+		Si(vector[i]< num) entonces
 
-		minimo<- vector[i]
-
+		<<"El numero mayor es: ", A[i]
+ 
+                <<"y esta en la", +i "posicion"-
 	Fin_Para
 
 	<<”El valor minimo del vector es : “, +minimo  
