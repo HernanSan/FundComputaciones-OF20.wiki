@@ -6,6 +6,41 @@
 
 Inicio
 
+     i,j,n,limi[0-n]
+
+    i<-0, n<-0, lim<-0
+
+    <<”Ingrese el límite del arreglo”
+
+    >>lim
+
+    A[n],i[0-n]
+
+    J<-n-1
+
+    Lim<-div(n/2)
+
+    Para(i<-0; i<lim ; i++) Hacer
+
+          <<”Ingrese el numero “, +i ”del arreglo”
+
+           >>A[i]	
+
+     Fin_Para
+
+     Para(i<-0;i<lim;i++)hacer
+
+	aux <- A[i]
+
+	A[i]<- A[j]
+
+	j <- j-1
+
+     Fin_Para
+
+Fin
+
+
 
 
 
