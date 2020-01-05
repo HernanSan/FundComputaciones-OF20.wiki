@@ -71,19 +71,20 @@ Inicio
 
 	Media <- suma / n
 
-	superaMedia
+	
 
        Para(i<-0 ; i<n ; i++) hacer
 
               Si(nota[i] > media) entonces
 
-	             superaMedia<- nota[i]
+	             superaMedia<- superaMedia + 1
 
                       Sino
 
-		             noSuperaMedia<- nota[i]
+		             noSuperaMedia<- noSuperaMedia + 1
+             Fin_Si
 
-Fin_Si
+      Fin_Para
 
 <<”No superan la media:  “, +noSuperanMedia, “notas. Si superan la media:  “, +superanMedia, “notas. ”
 
